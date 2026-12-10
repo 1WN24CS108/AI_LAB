@@ -33,3 +33,11 @@ if "alive(Anil)" in facts:
             print("Resolution successful")
             print("Empty clause obtained")
             print("Hence proved:", conclusion)
+output: 
+Anil is alive
+Anil is not killed
+Peanuts is food
+John likes peanuts
+Resolution successful
+Empty clause obtained
+Hence proved: likes(John,Peanuts)
